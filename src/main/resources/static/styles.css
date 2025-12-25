@@ -1,0 +1,307 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #3b82f6, #0f172a);
+    min-height: 100vh;
+    color: #f9fafb;
+}
+
+.app-shell {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 24px;
+    background: rgba(15, 23, 42, 0.9);
+    border-radius: 24px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(148, 163, 184, 0.4);
+}
+
+.app-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #4f46e5, #22c55e);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 18px;
+    color: white;
+}
+
+.logo-text-title {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.logo-text-sub {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+.user-badge {
+    font-size: 14px;
+    color: #e5e7eb;
+}
+
+.tag-role {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    background: rgba(59, 130, 246, 0.15);
+    border: 1px solid rgba(59, 130, 246, 0.5);
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
+    gap: 24px;
+}
+
+/* Carte de droite : events / dashboard */
+.card {
+    background: radial-gradient(circle at top left, rgba(37, 99, 235, 0.35), rgba(15, 23, 42, 0.95));
+    border-radius: 18px;
+    padding: 18px 20px;
+    border: 1px solid rgba(148, 163, 184, 0.4);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+}
+
+.card-title {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.card-sub {
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 16px;
+}
+
+.stats-row {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.stat-pill {
+    flex: 1;
+    padding: 10px 12px;
+    border-radius: 14px;
+    background: rgba(15, 23, 42, 0.85);
+    border: 1px solid rgba(55, 65, 81, 0.9);
+    font-size: 11px;
+}
+
+.stat-label {
+    color: #9ca3af;
+    margin-bottom: 4px;
+}
+
+.stat-value {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+/* Events list */
+.event-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-height: 320px;
+    overflow-y: auto;
+}
+
+.event-item {
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: rgba(15, 23, 42, 0.9);
+    border: 1px solid rgba(55, 65, 81, 0.9);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+}
+
+.event-info-title {
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.event-info-meta {
+    color: #9ca3af;
+    font-size: 11px;
+}
+
+.badge-type {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 1px 6px;
+    border-radius: 999px;
+    background: rgba(59, 130, 246, 0.1);
+    border: 1px solid rgba(59, 130, 246, 0.5);
+    font-size: 10px;
+}
+
+.btn-primary, .btn-outline {
+    padding: 7px 12px;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 500;
+    transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #4f46e5, #22c55e);
+    color: white;
+    box-shadow: 0 10px 25px rgba(34, 197, 94, 0.4);
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 30px rgba(34, 197, 94, 0.5);
+}
+
+.btn-outline {
+    background: transparent;
+    color: #e5e7eb;
+    border: 1px solid rgba(148, 163, 184, 0.7);
+}
+
+.btn-outline:hover {
+    background: rgba(148, 163, 184, 0.1);
+}
+
+/* Colonne gauche : auth */
+.auth-card {
+    background: rgba(15, 23, 42, 0.95);
+    border-radius: 18px;
+    padding: 18px 20px;
+    border: 1px solid rgba(148, 163, 184, 0.4);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+}
+
+.auth-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+    background: rgba(15, 23, 42, 0.9);
+    padding: 4px;
+    border-radius: 999px;
+    border: 1px solid rgba(55, 65, 81, 0.9);
+}
+
+.auth-tab {
+    flex: 1;
+    padding: 6px 0;
+    font-size: 12px;
+    border-radius: 999px;
+    text-align: center;
+    cursor: pointer;
+    color: #9ca3af;
+}
+
+.auth-tab.active {
+    background: linear-gradient(135deg, #4f46e5, #22c55e);
+    color: white;
+    font-weight: 600;
+}
+
+.form-group {
+    margin-bottom: 10px;
+}
+
+.form-label-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    margin-bottom: 4px;
+    color: #9ca3af;
+}
+
+.form-input, .form-select {
+    width: 100%;
+    padding: 7px 9px;
+    border-radius: 11px;
+    border: 1px solid rgba(55, 65, 81, 0.9);
+    background: rgba(15, 23, 42, 0.9);
+    color: #e5e7eb;
+    font-size: 12px;
+}
+
+.form-input:focus, .form-select:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 1px rgba(79, 70, 229, 0.4);
+}
+
+.form-footer-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+    margin-bottom: 14px;
+    font-size: 11px;
+    color: #9ca3af;
+}
+
+.checkbox-remember {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.error-banner {
+    background: rgba(248, 113, 113, 0.1);
+    border: 1px solid rgba(248, 113, 113, 0.7);
+    color: #fecaca;
+    padding: 7px 9px;
+    border-radius: 10px;
+    font-size: 11px;
+    margin-bottom: 8px;
+}
+
+.success-banner {
+    background: rgba(34, 197, 94, 0.1);
+    border: 1px solid rgba(34, 197, 94, 0.7);
+    color: #bbf7d0;
+    padding: 7px 9px;
+    border-radius: 10px;
+    font-size: 11px;
+    margin-bottom: 8px;
+}
+
+.small-muted {
+    font-size: 11px;
+    color: #9ca3af;
+    margin-top: 8px;
+}
+
+@media (max-width: 900px) {
+    .layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
